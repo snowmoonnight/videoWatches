@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.viewer-count {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 1.2em;
+}
+
+.count-label {
+    opacity: 0.9;
+}
+
+.count-number {
+    font-size: 1.5em;
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px 20px;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+}
+
+main {
+    padding: 40px;
+}
+
+.video-wrapper {
+    position: relative;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    background: #000;
+}
+
+#videoPlayer {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-height: 70vh;
+}
+
+.status-message {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    display: none;
+}
+
+.status-message.success {
+    background: rgba(76, 175, 80, 0.9);
+    color: white;
+    display: block;
+}
+
+.status-message.error {
+    background: rgba(244, 67, 54, 0.9);
+    color: white;
+    display: block;
+}
+
+.status-message.info {
+    background: rgba(33, 150, 243, 0.9);
+    color: white;
+    display: block;
+}
+
+.info-section {
+    text-align: center;
+}
+
+.description {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.watch-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 30px;
+    background: #f5f5f5;
+    border-radius: 30px;
+    font-size: 1.1em;
+}
+
+.status-icon {
+    font-size: 1.5em;
+}
+
+.watch-status.completed {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.watch-status.completed .status-icon {
+    content: '✓';
+}
+
+.watch-status.watching {
+    background: #e3f2fd;
+    color: #1976d2;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+    
+    .viewer-count {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    main {
+        padding: 20px;
+    }
+}
+

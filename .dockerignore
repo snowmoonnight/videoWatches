@@ -1,0 +1,11 @@
+node_modules
+npm-debug.log
+watch_records.json
+.git
+.gitignore
+README.md
+部署说明.md
+阿里云部署指南.md
+停止服务器.bat
+.DS_Store
+

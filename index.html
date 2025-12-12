@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>视频打卡网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>视频打卡网站</h1>
+            <div class="viewer-count">
+                <span class="count-label">观看次数：</span>
+                <span id="viewerCount" class="count-number">加载中...</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="video-wrapper">
+                <video id="videoPlayer" controls>
+                    <source src="video.mp4" type="video/mp4">
+                    您的浏览器不支持视频播放。
+                </video>
+                <div id="statusMessage" class="status-message"></div>
+            </div>
+
+            <div class="info-section">
+                <p class="description">请完整观看视频以完成打卡</p>
+                <div id="watchStatus" class="watch-status">
+                    <span class="status-icon">⏳</span>
+                    <span class="status-text">等待观看...</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="fingerprint.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
